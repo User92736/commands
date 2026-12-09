@@ -1,0 +1,1 @@
+javascript:(function(){var d=document.body.style;d.position='relative';var start=Date.now();var timer=setInterval(function(){var timePassed=Date.now()-start;if(timePassed>15000){clearInterval(timer);d.top='0px';d.left='0px';return;}d.top=(Math.sin(timePassed/10)*10)+'px';d.left=(Math.cos(timePassed/10)*10)+'px';},10);})();
